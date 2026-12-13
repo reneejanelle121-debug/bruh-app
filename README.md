@@ -4,9 +4,10 @@ A free, private, personalizable companion app for teens, built as a replica of a
 setup notebook a mom built for her daughter: everything in one place, decisions
 still in the teen's hands.
 
-**Live app:** enable GitHub Pages for this repo (Settings → Pages → GitHub Actions),
-then the app is served from the repo's Pages URL. It installs to a phone home
-screen from the browser — no app store, no fees, no account.
+**Live app:** <https://reneejanelle121-debug.github.io/bruh-app/> once GitHub
+Pages is enabled for this repo (Settings → Pages → Deploy from a branch →
+`main` / root). It installs to a phone home screen from the browser — no app
+store, no fees, no account.
 
 ## What is inside
 
