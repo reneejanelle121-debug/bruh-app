@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7a3b2e">
+<meta name="description" content="A private, personalizable teen companion app: mood, sleep, homework, goals, safety log, affirmations and more. Data stays on your device.">
+<title>bruh — your setup notebook</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menuBtn" class="icon-btn" aria-label="Open menu">☰</button>
+  <div class="brand"><span id="brandMark">b</span><div><strong id="brandName">bruh</strong><small id="brandSub">your setup notebook</small></div></div>
+  <button id="quickBtn" class="pill-btn">Quick check-in</button>
+</header>
+<div class="shell">
+  <nav id="sideNav" aria-label="App sections"></nav>
+  <main id="app" tabindex="-1"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
